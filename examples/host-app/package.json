@@ -1,0 +1,22 @@
+{
+  "name": "global-auth-host-example",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal Fastify host application demonstrating a Global AUTH integration.",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fastify": "^5.4.0",
+    "global-auth": "file:../.."
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
